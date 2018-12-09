@@ -1,0 +1,1 @@
+To insert a test in Biovarase, you must go from the  menubar on the voice Test.

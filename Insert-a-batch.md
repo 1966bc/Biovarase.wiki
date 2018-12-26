@@ -8,3 +8,5 @@ In the main window, select a test, then from the menu bar select Batches and aft
 Or from menu bar click File and then click on Data
 
 ![Data](https://user-images.githubusercontent.com/5463566/50446312-bdcf8300-0914-11e9-8493-548b0653d999.png )
+
+From this page after selection a test, you can click on Batch button on the left. 

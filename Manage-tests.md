@@ -1,16 +1,16 @@
-# Open tests window.
+## Open tests window.
 From menu bar click on File and after click on Tests.
 
 ![Tests](https://user-images.githubusercontent.com/5463566/50446711-b01afd00-0916-11e9-861d-7832b22a9c98.png)
 
-# Insert a new test
+## Insert a new test
 From Tests windows click on Add, the following window will open.
 
 ![Insert test](https://user-images.githubusercontent.com/5463566/50446637-5286b080-0916-11e9-81e4-3c2acc11c97b.png)
 
 Fill all fields and press Save.
 
-# Update a test
+## Update a test.
 From Tests windows make double click on a row or select a row and press Edito button, the following window will open.
 
 ![Update test](https://user-images.githubusercontent.com/5463566/50446642-5c101880-0916-11e9-92cc-750abf43b8eb.png)

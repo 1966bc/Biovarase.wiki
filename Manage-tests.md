@@ -13,6 +13,6 @@ Fill all fields and press Save.
 ## _Update a test._
 From Tests windows make double click on a row or select a row and press Edit button, the following window will open.
 
-![Update test](https://user-images.githubusercontent.com/5463566/50446642-5c101880-0916-11e9-92cc-750abf43b8eb.png)
+![Update test](https://user-images.githubusercontent.com/5463566/52530566-35604280-2d08-11e9-8dab-502d4cdff3b9.png)
 
 Fill all fields and press Save.

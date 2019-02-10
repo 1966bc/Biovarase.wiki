@@ -6,7 +6,7 @@ From menu bar click on File voice and after press on Tests voice.
 ## _Insert a new test_
 From Tests windows click on Add, the following window will open.
 
-![Insert test](https://user-images.githubusercontent.com/5463566/50446637-5286b080-0916-11e9-81e4-3c2acc11c97b.png)
+![Insert test](https://user-images.githubusercontent.com/5463566/52530546-f500c480-2d07-11e9-91d1-6395cdc8f305.png)
 
 Fill all fields and press Save.
 

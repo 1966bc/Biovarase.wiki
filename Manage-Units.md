@@ -8,7 +8,7 @@ Click on Add to add a new unit
 
 ![Add new unit](https://user-images.githubusercontent.com/5463566/52530890-0c8e7c00-2d0d-11e9-87d2-2cad6d0cee9e.png)
 
-fill all fields and then press Save button.
+Fill all fields and then press Save button.
 
 # How update a unit of measure.
 
@@ -20,7 +20,7 @@ Select a unit on the list, then click on Edit button, you can even do double cli
 
 ![Update unit](https://user-images.githubusercontent.com/5463566/52530885-000a2380-2d0d-11e9-8d5a-659138ada90c.png)
 
-fill all fields and then press Save button.
+Fill all fields and then press Save button.
 
 
 

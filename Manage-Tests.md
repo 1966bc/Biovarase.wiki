@@ -1,5 +1,5 @@
 ## _Open Tests window._
-From menu bar click on File voice and after press on Tests voice.
+From menu bar click on Edit voice then on Tests voice.
 
 ![Tests](https://user-images.githubusercontent.com/5463566/50446711-b01afd00-0916-11e9-861d-7832b22a9c98.png)
 

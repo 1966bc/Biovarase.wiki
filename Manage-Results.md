@@ -15,4 +15,4 @@ Or from menu bar select Edit voice and then click on Data.
 From this page select a test from combo box, then select a batch from below list box and press Test button on the right. 
 
 In the windows that will appear, fill all fileds and press Save.
-![Insert a result from data](https://user-images.githubusercontent.com/5463566/52530742-d69bc880-2d09-11e9-8b87-d8a8c5538448.png)
+![Insert a result from data](https://user-images.githubusercontent.com/5463566/63935585-1768ee00-ca5e-11e9-91cd-8285f5f57915.png)

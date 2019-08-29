@@ -4,7 +4,7 @@ To insert a new batch for a test, there are two ways we can do this.
 
 In the main window, select a test from combo box, then from the menu bar select Batches and click on Add Batch.
 
-![Insert a batch](https://user-images.githubusercontent.com/5463566/52530768-5de93c00-2d0a-11e9-9bd9-ec8e74850454.png)
+![Insert a batch](https://user-images.githubusercontent.com/5463566/63935004-df14e000-ca5c-11e9-903d-f06c07ea9c0f.png)
 
 In the windows that will appear, fill all fileds and press Save.
 

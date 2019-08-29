@@ -16,4 +16,4 @@ From this page after selection a test, you click on Batch button on the left.
 
 In the windows that will appear, fill all fileds and press Save.
 
-![Insert batch](https://user-images.githubusercontent.com/5463566/50446545-a349d980-0915-11e9-8da1-96f9b42afddb.png)
+![Insert batch](https://user-images.githubusercontent.com/5463566/63934849-92c9a000-ca5c-11e9-99ad-e342a13bfcd1.png)

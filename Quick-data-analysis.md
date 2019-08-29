@@ -10,7 +10,7 @@ You can still change this date if you want to see more data.
 
 After choosing the date press the export button.
 
-A file like this I' will appear.
+a file like this will be created.
 
 ![QC data export format](https://user-images.githubusercontent.com/5463566/63941068-1be7d380-ca6b-11e9-99d9-9a964230c4e4.png)
 

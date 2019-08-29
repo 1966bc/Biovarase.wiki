@@ -1,19 +1,19 @@
 # How insert a new batch.
 
-To insert a new batch for a test, there are two ways we can do this.
+To insert a new batch for a test, there are two ways.
 
 In the main window, select a test from combo box, then from the menu bar select Batches and click on Add Batch.
 
 ![Insert a batch](https://user-images.githubusercontent.com/5463566/63935004-df14e000-ca5c-11e9-903d-f06c07ea9c0f.png)
 
-In the windows that will appear, fill all fileds and press Save.
+In the windows that will appear, fill all fields and press Save.
 
-Or from menu bar select File and then click on Data
+Or from menu bar select Edit voice and then click on Data
 
 ![Data](https://user-images.githubusercontent.com/5463566/52530466-60e22d80-2d06-11e9-8b7f-c6d235f4008a.png)
 
-From this page after selection a test, you click on Batch button on the left. 
+From this page after selecting a test, you click on Batch button on the left. 
 
-In the windows that will appear, fill all fileds and press Save.
+In the windows that will appear, fill all fields and press Save.
 
 ![Insert batch](https://user-images.githubusercontent.com/5463566/63934849-92c9a000-ca5c-11e9-99ad-e342a13bfcd1.png)

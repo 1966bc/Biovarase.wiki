@@ -6,6 +6,8 @@ To launch, locate on menu bar, File/Export/Analytical Goals and click on it.
 
 After choosing the number of elements, values, press the export button.
 
+![Analytical Goals elements set](https://user-images.githubusercontent.com/5463566/63989963-8a1bad00-cae2-11e9-9d0c-2a6c160d3ed6.png)
+
 a file like this will be created.
 
 ![Analytical Goals File](https://user-images.githubusercontent.com/5463566/63989684-8a677880-cae1-11e9-966a-16eba38b6b00.png)

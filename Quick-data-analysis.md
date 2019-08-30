@@ -14,5 +14,17 @@ a file like this will be created.
 
 ![QC data export format](https://user-images.githubusercontent.com/5463566/63941068-1be7d380-ca6b-11e9-99d9-9a964230c4e4.png)
 
+*    A) Test, test name
+*    B) Batch, lot number
+*    C) Target, target
+*    D) Result, result
+*    E)avg, average
+*    F)bias
+*    G) SD, standar deviation    
+*    H)sd standard deviation computed
+*    I)cv coefficient of variation computed
+*    J) Wstg, westgard rule
+*    K) Date, date of result
+
 
 

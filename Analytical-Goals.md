@@ -4,7 +4,7 @@ To launch, locate on menu bar, File/Export/Analytical Goals and click on it.
 
 ![Analytical Goals Frame](https://user-images.githubusercontent.com/5463566/63989745-cb5f8d00-cae1-11e9-81d1-458a17b8bf8e.png)
 
-After choosing the number of elements, values, press the export button.
+After choosing the number of elements, values to export press the export button.
 
 ![Analytical Goals elements set](https://user-images.githubusercontent.com/5463566/63989963-8a1bad00-cae2-11e9-9d0c-2a6c160d3ed6.png)
 

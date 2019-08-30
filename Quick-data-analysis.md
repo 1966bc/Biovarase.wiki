@@ -6,6 +6,8 @@ To launch, locate on menu bar, File/Export/Quick data analysis and click on it.
 
 When the windows is open the program sets on the calendar the last available date for data.
 
+![Quick data analysis export date setting](https://user-images.githubusercontent.com/5463566/63990815-a9680980-cae5-11e9-8bbf-06b26d50cb9e.png)
+
 You can still change this date if you want to see more data.
 
 After choosing the date press the export button.

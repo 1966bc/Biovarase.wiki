@@ -1,0 +1,1 @@
+The first time you log into Biovarase you can log in using the word "adm" as your user and the word "adm" as your password again.
